@@ -27,7 +27,7 @@
 
 **Resources**
 - [📝 Contributing](CONTRIBUTION)
-- [🤝 Code of Conduct](CODE-OF-CONDUCT)
+- [🤝 Code of Conduct](CODE‐OF‐CONDUCT)
 - [📄 License](License)
 
 ---
